@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+backend/.env
+
+# Ingestion runtime data (Chroma)
+backend/data/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local data
+*.log
+pdf/*
+!pdf/.gitkeep
+reports/*
+!reports/.gitkeep
+*.rar
+
+# Local PostgreSQL data volume created by Docker
+bd/
+claude.md
+UML/*
